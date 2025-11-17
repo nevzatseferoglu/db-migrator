@@ -1,0 +1,16 @@
+
+datasources:
+  input:
+    url: jdbc:postgresql://localhost:5432/inputdb
+    username: inputdb
+    password: inputdb
+    driver-class-name: org.postgresql.Driver
+  target:
+    url: jdbc:postgresql://localhost:5433/targetdb
+    username: targetdb
+    password: targetdb
+    driver-class-name: org.postgresql.Driver
+
+select-sql: "select id, name, age from public.user"
+insert-sql: "insert into public.user(id, name, age) values (?, ?, ?)"
+
